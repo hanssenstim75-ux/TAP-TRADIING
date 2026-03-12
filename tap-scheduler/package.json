@@ -1,0 +1,13 @@
+{
+  "name": "tap-trading-scheduler",
+  "version": "1.0.0",
+  "description": "TAP Trading daily Discord scheduler — posts IN/WATCHING/OUT at 9 AM Brussels",
+  "main": "server.js",
+  "scripts": {
+    "start": "TZ=Europe/Brussels node server.js",
+    "dev": "TZ=Europe/Brussels node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

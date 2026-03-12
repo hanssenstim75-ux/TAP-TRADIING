@@ -1,0 +1,9 @@
+[build]
+builder = "nixpacks"
+
+[deploy]
+startCommand = "TZ=Europe/Brussels node server.js"
+restartPolicyType = "always"
+
+[environment]
+TZ = "Europe/Brussels"
